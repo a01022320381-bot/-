@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>텍스트 복사</title>
+    <style>
+        body { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; font-family: sans-serif; }
+        button { padding: 15px 30px; font-size: 18px; cursor: pointer; background: #007bff; color: white; border: none; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <p>아래 버튼을 누르면 텍스트가 복사됩니다.</p>
+    <button onclick="copyText()">내용 복사하기</button>
+
+    <script>
+        function copyText() {
+            const myText = "여기에 복사할 내용을 넣으세요";
+            navigator.clipboard.writeText(myText).then(() => {
+                alert("복사 완료!");
+            });
+        }
+    </script>
+</body>
+</html>
